@@ -1,0 +1,39 @@
+{
+  "_comment": "One photo, three shots: establish -> detail -> reveal. Paths are relative to this file.",
+  "title": "What the Water Carries",
+  "size": "1920x1080",
+  "fps": 30,
+  "crossfade": 0.8,
+  "caption_style": {"font": "Inter", "size": 46, "position": "bottom"},
+  "shots": [
+    {
+      "image": "../../../../src/source.png",
+      "scene": "../../cinematic-video/examples/forest-stream.json",
+      "move": "crane-down", "amount": 0.03, "duration": 5,
+      "focus": [0.68, 0.32],
+      "lines": [
+        {"text": "Light finds its way into the forest.",
+         "text2": "Cahaya menemukan jalannya ke dalam hutan.", "at": 1.2, "dur": 3.2}
+      ]
+    },
+    {
+      "image": "../../../../src/source.png",
+      "scene": "../../cinematic-video/examples/forest-stream.json",
+      "move": "dolly-in", "amount": 0.2, "duration": 5,
+      "focus": [0.8, 0.62],
+      "lines": [
+        {"text": "But the stream carries more than light.",
+         "text2": "Tapi sungai membawa lebih dari sekadar cahaya.", "at": 0.6, "dur": 3.6}
+      ]
+    },
+    {
+      "image": "../../../../src/source.png",
+      "scene": "../../cinematic-video/examples/forest-stream.json",
+      "move": "dolly-out", "amount": 0.3, "duration": 6,
+      "lines": [
+        {"text": "Everything we drop, the water remembers.",
+         "text2": "Semua yang kita buang, diingat oleh air.", "at": 0.8, "dur": 4.2}
+      ]
+    }
+  ]
+}
